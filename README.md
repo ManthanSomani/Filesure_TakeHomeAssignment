@@ -1,6 +1,8 @@
 # A company’s story
 
-Tarangini Packaging Private Limited is a fictional company. [Read the audit](AUDIT.md) for the evidence behind each year, the two unresolved questions, the brief and the applicant's submission checklist. This is a local, dependency-free static project.
+[Open the company profile](https://manthansomani.github.io/Filesure_TakeHomeAssignment/story.html) · [Search the sample filings](https://manthansomani.github.io/Filesure_TakeHomeAssignment/)
+
+Tarangini Packaging Private Limited is a fictional company. [Read the audit](AUDIT.md) for the evidence behind each year, the two unresolved questions, the brief and the applicant's submission checklist. The site is a dependency-free static project.
 
 ## Open the page
 
@@ -61,6 +63,8 @@ The first implementation positioned the −22.6 loss label too close to the 2019
 With the local preview running, open [empty filings](http://127.0.0.1:8132/empty/), [bad JSON](http://127.0.0.1:8132/invalid/), [5,000-character name](http://127.0.0.1:8132/long/), [2,000 rows](http://127.0.0.1:8132/many/), [changed figure](http://127.0.0.1:8132/changed/) or [unavailable source](http://127.0.0.1:8132/unavailable/). Each fixture serves an in-memory response. Return to the root to load the actual supplied data. Test limits are implementation choices.
 
 ## Handoff
+
+The [GitHub Pages workflow](.github/workflows/pages.yml) runs on pushes to `main`. It rebuilds the profile, checks it against the committed HTML and runs both test suites before publishing the eight site files.
 
 The static runtime files are index.html, landing.css, landing.js, story.html, style.css, model.js, app.js and filings.json. Keep these eight files together. The builder, tests, source template and audit are included for review and development.
 
