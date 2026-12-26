@@ -1,3 +1,6 @@
+index.html text eol=lf
+page.html text eol=lf
+story.html text eol=lf
 filings.json -text
 Project-Brief.pdf -text
 ai-chats/** -text
