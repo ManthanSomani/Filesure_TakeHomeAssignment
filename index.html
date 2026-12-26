@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Company filings search | FileSure</title>
+  <meta name="description" content="Search the fictional filings of Tarangini Packaging Private Limited by company or director name.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="landing.css">
+  <script defer src="landing.js"></script>
+</head>
+<body class="landing">
+  <a href="#query" class="skip">Skip to search</a>
+  <header>
+    <div class="wrap mast">
+      <span class="brand">
+        <svg aria-hidden="true" width="27" height="30" viewBox="0 0 28 30" fill="currentColor">
+          <path d="M2 1h25l-5 6H2zM2 10h18l-5 6H2zM2 19h10L2 29z"/>
+        </svg>FileSure
+      </span>
+      <div role="navigation" aria-label="Search shortcuts" class="shortcuts" hidden>
+        <button type="button" data-mode="company">Companies</button>
+        <button type="button" data-mode="director">Directors</button>
+      </div>
+      <button type="button" id="help" hidden aria-haspopup="dialog" aria-label="How it works">
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9a3 3 0 1 1 4 3q-1 .5-1 2m0 3h.01"/></svg>
+        <span>How it works</span>
+      </button>
+      <a class="sample" href="story.html">View sample
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+    </div>
+  </header>
+  <dialog id="guide" aria-labelledby="guide-title">
+    <h2 id="guide-title">How it works</h2>
+    <p>This sample uses fictional filings for Tarangini Packaging Private Limited.</p>
+    <p>Choose <strong>Companies</strong> to open the overview. Compare revenue and profit in charts or a table, then open a year to check its source filings.</p>
+    <p>Choose <strong>Directors</strong> to find a filing that names the person. These records show past events and may not reflect the current board.</p>
+    <p>Choose a search type and enter part of a name, or select a suggestion. Use the arrow keys and Enter to choose with a keyboard.</p>
+    <form method="dialog"><button>Got it</button></form>
+  </dialog>
+  <main class="landing-main">
+    <div class="backdrop" aria-hidden="true"><div class="spot"></div></div>
+    <div class="intro">
+      <h1>Company filings, <span>analysed.</span></h1>
+      <p class="summary">Look up a company or director to see how revenue, profit and board membership changed over nine financial years.</p>
+
+      <form id="lookup" role="search" aria-label="Sample filings" hidden>
+        <div class="modes" role="radiogroup" aria-labelledby="mode-label">
+          <span id="mode-label">Search for:</span>
+          <label><input type="radio" name="mode" value="company" checked> Companies</label>
+          <label><input type="radio" name="mode" value="director"> Directors</label>
+        </div>
+        <div class="search-row">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="query" role="combobox" aria-label="Company name" placeholder="Company name" aria-autocomplete="list" aria-expanded="false" aria-controls="results" autocomplete="off" spellcheck="false">
+          <button type="submit">Search</button>
+        </div>
+        <div id="results" role="listbox" aria-label="Matches" hidden>
+          <a role="option" tabindex="-1" id="company" href="story.html"><strong>Tarangini Packaging Private Limited</strong><small>Company overview and financials</small></a>
+          <a role="option" tabindex="-1" id="arvind" href="story.html#row11"><strong>Arvind Rao</strong><small>Tarangini Packaging · Director left · S1130</small></a>
+          <a role="option" tabindex="-1" id="farah" href="story.html#row12"><strong>Farah Khan</strong><small>Tarangini Packaging · Director joined · S1131</small></a>
+          <a role="option" tabindex="-1" id="meera" href="story.html#row1"><strong>Meera Joshi</strong><small>Tarangini Packaging · Director at incorporation · S1001</small></a>
+        </div>
+        <div id="feedback" role="status"></div>
+      </form>
+      <div class="examples">
+        <span>Try</span>
+        <a href="story.html">Tarangini Packaging</a>
+        <a href="story.html#row1">Meera Joshi</a>
+        <a href="story.html#row12">Farah Khan</a>
+      </div>
+      <a class="read-story" id="read" href="story.html">View company filings
+        <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+      </a>
+    </div>
+  </main>
+</body>
+</html>

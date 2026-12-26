@@ -1,0 +1,15 @@
+# Local submission planning and machine-specific conversation exporter
+/SUBMISSION-AUDIT.md
+/export-codex.py
+/ai-chats/*.tmp
+# Keep these local until reviewed and approved for public sharing.
+/ai-chats/FileSure-Codex.html
+/ai-chats/FileSure-Codex.jsonl
+
+# Local environment and editor files
+.env
+.env.*
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/

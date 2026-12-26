@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Company story | FileSure</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="landing.js"></script>
+  <script defer src="app.js"></script>
+</head>
+
+<body id="top">
+<a href="#content" class="skip">Skip to company details</a>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="index.html" aria-label="FileSure home">
+      <svg aria-hidden="true" width="27" height="30" viewBox="0 0 28 30" fill="currentColor">
+        <path d="M2 1h25l-5 6H2zM2 10h18l-5 6H2zM2 19h10L2 29z"/>
+      </svg>FileSure
+    </a>
+    <form id="lookup" role="search" aria-label="Sample filings" hidden>
+      <div class="search-row">
+        <select name="mode" aria-label="Search for">
+          <option value="company">Companies</option>
+          <option value="director">Directors</option>
+        </select>
+        <input type="search" id="query" role="combobox" aria-label="Company name" placeholder="Company name" aria-describedby="coverage" aria-autocomplete="list" aria-expanded="false" aria-controls="results" autocomplete="off" spellcheck="false">
+        <button type="submit" aria-label="Search">
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <span>Search</span>
+        </button>
+      </div>
+      <div class="suggestions">
+        <!-- search results -->
+        <div id="feedback" role="status"></div>
+      </div>
+      <span class="sr" id="coverage">Search one fictional company and three directors.</span>
+    </form>
+    <a class="source" href="filings.json" download="filings.json" aria-label="Download JSON"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Download JSON</span></a>
+  </div>
+</header>
+<main id="content" tabindex="-1" class="wrap">
+  <div id="state"><noscript>Enable JavaScript to read the story, or download the JSON above to inspect the filings.</noscript></div>
+  <article hidden>
+    <div class="identity">
+      <div class="emblem"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V3h10v18m0-12h5v12M8.5 7h.3m2.5 0h.3m-3.1 4h.3m2.5 0h.3m-3.1 4h.3m2.5 0h.3M9 21v-3h2v3"/></svg></div>
+      <div>
+        <div class="name"><h1></h1><span class="fiction">Fictional data</span></div>
+        <div class="meta">
+          <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM3 10h18M8 3v4m8-4v4"/></svg>FY 2016–17 to 2024–25</span>
+          <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H5V3zM14 3v5h5M9 12h6m-6 4h5"/></svg>19 source rows</span>
+          <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1v14"/></svg>8 years with accounts</span>
+        </div>
+      </div>
+    </div>
+    <div class="layout">
+      <nav aria-label="On this page" hidden>
+        <p>On this page</p>
+        <a href="#overview" aria-current="location"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Overview</a>
+        <a href="#financials"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V6m5 10V9"/></svg>Financials</a>
+        <a href="#years"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l3 2"/></svg>Year by year</a>
+        <a href="#notes"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H5V3zM14 3v5h5M9 12h6m-6 4h5"/></svg>Data notes</a>
+      </nav>
+      <div class="sections">
+        <section id="overview" tabindex="-1" aria-labelledby="overview-title">
+          <h2 id="overview-title">Overview</h2>
+          <p class="lead">Tarangini went from a ₹3.1 lakh loss in 2016–17 to a ₹102.3 lakh profit in 2024–25. <a href="#gap">Accounts are missing for 2020–21</a> and <a href="#unit">the 2023–24 unit is uncertain</a>.</p>
+          <div class="cards">
+            <div class="card facts">
+              <div class="heading"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V3h10v18m0-12h5v12M8.5 7h.3m2.5 0h.3m-3.1 4h.3m2.5 0h.3m-3.1 4h.3m2.5 0h.3M9 21v-3h2v3"/></svg>Incorporation</h3>
+                <a href="#row1" aria-label="S1001, view incorporation filing">S1001 <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+              <dl id="incorporation"></dl>
+            </div>
+            <div class="card facts">
+              <div class="heading"><h3><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V6m5 10V9"/></svg>Accounts · FY 2024–25</h3>
+                <a href="#row19" aria-label="S1266, view latest accounts">S1266 <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div>
+              <dl id="latest"></dl>
+            </div>
+          </div>
+        </section>
+        <section id="financials" aria-labelledby="performance">
+          <div class="heading"><h2 id="performance">Financials</h2><span class="unit">Amounts in ₹ lakh</span></div>
+          <div class="card">
+            <div class="switch" role="tablist" aria-label="Financial view">
+              <button type="button" role="tab" id="chart-tab" aria-selected="true" aria-controls="charts"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-5m5 5V6m5 10V9"/></svg>Charts</button>
+              <button type="button" role="tab" id="table-tab" aria-selected="false" tabindex="-1" aria-controls="figures"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 4h18v16H3zM3 9h18M3 14h18M9 9v11"/></svg>Table</button>
+            </div>
+            <div id="charts" role="tabpanel" aria-labelledby="chart-tab"></div>
+            <div id="figures" role="tabpanel" aria-labelledby="table-tab" hidden></div>
+            <div class="key">
+              <a href="#gap"><i class="stripe"></i>2020–21 accounts missing</a>
+              <a href="#unit"><i class="warn" aria-hidden="true">!</i>2023–24 unit uncertain</a>
+              <a href="#notes">See data notes <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </section>
+        <section id="years" aria-labelledby="story">
+          <div class="heading"><h2 id="story">Year by year</h2><button id="expand" aria-expanded="false" aria-controls="timeline">Show all filings</button></div>
+          <p>Open a year for the original filings. Events without a financial year appear by filing date, April to March.</p>
+          <div class="card" id="timeline"></div>
+        </section>
+        <section id="notes" aria-labelledby="explain">
+          <h2 id="explain">Data notes</h2>
+          <p>19 rows contain 18 distinct filing IDs. The company and all figures are fictional.</p>
+          <div class="notes">
+            <div id="gap"><h3>One year without accounts</h3><p>Only director changes appear for 2020–21. The gap means unknown, never zero. We skip annual changes across it. <a href="#row10">S1129</a>, filed in January 2021, belongs to 2019–20.</p></div>
+            <div id="unit"><h3>An unusually small year</h3><p>Revenue goes from ₹638 lakh to ₹8.91 lakh to ₹1,124.6 lakh. Profit follows a similar pattern. <a href="#row18">S1239</a> says lakhs. Crores are possible but unverified, so we keep both figures as filed. Treat changes into and out of 2023–24 with caution.</p></div>
+            <div id="loan"><h3>Repayment appears first</h3><p>The repayment filing (<a href="#row15">S1190</a>, 30 June 2019) predates the registration filing (<a href="#row9">S1102</a>, 20 January 2020). Both name Sample Bank and ₹120 lakh. Without a loan ID we keep both entries separate and draw no conclusion about the balance.</p></div>
+            <div><h3>One set of accounts appears twice</h3><p>Both <a href="#row7">S1081</a> entries say 29 October 2019, once as 29/10/2019 and once as 2019-10-29. Every other field matches. Both appear in the record, but the charts and table count them once.</p></div>
+            <div><h3>One revision replaces an earlier filing</h3><p>For 2021–22 we use <a href="#row14">S1171</a>, marked “Revised”. It raised revenue from ₹402.9 to ₹412.9 lakh and lowered profit from ₹31.5 to ₹29.8 lakh. Both filings remain visible.</p></div>
+            <div><h3>Three units, one scale</h3><p>We divide rupees by 1,00,000 and multiply crores by 100 to show lakhs. Negative profit means a loss. Capital, share proceeds and loans stay separate from revenue.</p></div>
+            <div><h3>Filing dates and financial years</h3><p>The rows arrive out of order. We use the stated financial year, then sort by filing date. Six events have no year, so we group their filing dates from April to March. Actual event dates and the length of the first trading period are unknown.</p></div>
+            <div><h3>Three shareholder snapshots</h3><p>The only annual returns show two shareholders in 2016–17 and 2017–18, then five in 2022–23. We leave the other six counts unknown. An absent record here doesn’t prove a missed filing.</p></div>
+      </div>
+        </section>
+        <footer><a href="#top">Back to top ↑</a></footer>
+      </div>
+    </div>
+  </article>
+</main>
+<script type="application/json" id="reviewed"><!-- reviewed --></script>
+</body>
+</html>
