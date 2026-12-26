@@ -64,4 +64,4 @@ With the local preview running, open [empty filings](http://127.0.0.1:8132/empty
 
 The static runtime files are index.html, landing.css, landing.js, story.html, style.css, model.js, app.js and filings.json. Keep these eight files together. The builder, tests, source template and audit are included for review and development.
 
-The [ai-chats folder](ai-chats/) is reserved for unedited conversation exports. Follow the [submission checklist](AUDIT.md#submission-checklist-for-the-applicant) before sending anything.
+Read the [unedited Codex conversation](ai-chats/FileSure-Codex.md) directly on GitHub. The Markdown export preserves the original prompts, progress messages and replies in order. The [attachments](ai-chats/attachments/) are the images supplied with the prompts. See the [submission checklist](AUDIT.md#submission-checklist-for-the-applicant) for the other deliverables.
