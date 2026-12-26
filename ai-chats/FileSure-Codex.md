@@ -1813,3 +1813,100 @@ I’ll export the original Codex messages directly to Markdown, verify every pro
 ## 092 · Codex · Progress
 
 The Markdown export contains all 13 of your prompts, including this request. The five original images are linked beside their prompts. I’ll now compare the Markdown with Codex’s history, check the image files and verify the public GitHub copy after pushing.
+
+---
+
+## 093 · Codex · Reply
+
+Done. Your unedited Codex conversation is now **publicly available in Markdown format**, as required by FileSure.
+
+- [View the full conversation (.md)](https://github.com/ManthanSomani/Filesure_TakeHomeAssignment/blob/main/ai-chats/FileSure-Codex.md)
+- [View the ai-chats folder](https://github.com/ManthanSomani/Filesure_TakeHomeAssignment/tree/main/ai-chats)
+
+**Verified**
+- All 92 messages available at export time preserved verbatim.
+- All 13 user prompts included.
+- All five original image attachments preserved.
+- Public Markdown file matches the local export byte for byte.
+- README updated with a direct link.
+
+The HTML and JSONL copies remain private and local. The export ends immediately before this confirmation.
+
+**Commit:** [`a2c9af5`](https://github.com/ManthanSomani/Filesure_TakeHomeAssignment/commit/a2c9af5)
+
+No deployment or submission was performed.
+
+---
+
+## 094 · User
+
+Okay now deploy the project using GitHub Pages and give me the live link. Make sure it opens without signing in and everything works properly on mobile and laptop.
+
+
+---
+
+## 095 · Codex · Progress
+
+I’ll check the repository and GitHub Pages settings, then deploy the site and test the public link without signing in. I’ll verify the search, financials, filing links and sticky navigation on phone and laptop layouts.
+
+---
+
+## 096 · Codex · Progress
+
+The repository is public, and GitHub Pages hasn’t been enabled yet. I’ll set up a deployment that runs the tests first and publishes only the eight files the site needs. The chat exports, brief and test files will stay in the repository.
+
+---
+
+## 097 · Codex · Progress
+
+GitHub’s build passed, including the 23 automated tests. The deployment is running. Once it finishes, I’ll request the site without cookies or credentials and compare the live files with the tested project.
+
+---
+
+## 098 · Codex · Progress
+
+::browser-complete{title="Verified the live FileSure site"}
+
+---
+
+## 099 · Codex · Reply
+
+**Your project is live on GitHub Pages!**
+
+### Live links
+
+- [Landing page](https://manthansomani.github.io/Filesure_TakeHomeAssignment/)
+- [Company story — recommended submission link](https://manthansomani.github.io/Filesure_TakeHomeAssignment/story.html)
+- [GitHub repository](https://github.com/ManthanSomani/Filesure_TakeHomeAssignment)
+
+### Deployment verification
+
+| Check | Result |
+|---|---|
+| Public access without sign-in | ✅ Passed |
+| All eight deployed files match local originals | ✅ Passed |
+| Mobile and laptop layouts | ✅ Passed |
+| Company and director search | ✅ Passed |
+| Sticky header and navigation | ✅ Passed |
+| Charts, tables and all 19 filing rows | ✅ Passed |
+| Automated tests | ✅ 23/23 passed |
+| Browser console errors | ✅ None observed |
+
+Mobile checks used simulated browser sizes, including 320px and 390px widths.
+
+Future pushes to `main` will automatically run the tests and redeploy the website.
+
+**Remaining submission tasks:** Record your video and refresh the AI chat export to include this deployment conversation. Nothing has been submitted to FileSure.
+
+---
+
+## 100 · User
+
+Okay now update the unedited Markdown chat export in the ai-chats folder to include this deployment conversation too and push it to the public GitHub repo.
+
+
+---
+
+## 101 · Codex · Progress
+
+I’ll refresh the Markdown from the original Codex history, check that the previous export is unchanged and the full deployment exchange is included, then push it and verify the public copy.
